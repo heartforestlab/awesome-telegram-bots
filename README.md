@@ -8,6 +8,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e1a63e154dd8e8829/media/badge.svg)](https://awesome.re)
+[![Stars](https://img.shields.io/github/stars/heartforestlab/awesome-telegram-bots?style=social)](https://github.com/heartforestlab/awesome-telegram-bots/stargazers)
+
+<p>⭐ 如果这份清单帮到了你，点个 <b>Star</b> 就是对我最大的鼓励！</p>
+<p>⭐ If this list helps you, a <b>Star</b> is the best thank-you!</p>
 
 [English](#english) · [简体中文](#简体中文)
 
@@ -36,6 +40,7 @@ A hand-picked collection of **open-source Telegram bots, bot frameworks, client 
 - [Storage & File Bots](#storage--file-bots)
 - [Learning Resources & Starter Kits](#learning-resources--starter-kits)
 - [Other Awesome Lists](#other-awesome-lists)
+- [⭐ Support This Project](#-support-this-project--支持一下)
 
 ---
 
@@ -166,6 +171,7 @@ Use these when you need full Telegram client capabilities (not just bots): readi
 - [存储与文件机器人](#存储与文件机器人)
 - [学习资源与入门模板](#学习资源与入门模板)
 - [其他 Awesome 清单](#其他-awesome-清单)
+- [⭐ 支持一下](#-support-this-project--支持一下)
 
 ---
 
@@ -273,6 +279,40 @@ Use these when you need full Telegram client capabilities (not just bots): readi
 - **[awesome-grammY](https://github.com/grammyjs/awesome-grammY)** ⭐ 283 — 基于 grammY 生态的社区项目合集。
 - **[awesome-telegram](https://github.com/juuuk/awesome-telegram)** — 涵盖机器人、频道与资源的综合清单。
 - **[TeleBotList](https://github.com/mariomarcolongo/TeleBotList)** — 托管在 GitHub 上的 Telegram 机器人源码合集。
+
+---
+
+## ⭐ Support This Project / 支持一下
+
+<p align="center">
+  <b>这份清单完全免费、持续更新。如果它帮你节省了时间，点个 Star 就是最大的鼓励，请我喝杯咖啡则是对我更新的直接支持。🙌</b><br/>
+  <i>This list is free and continuously updated. If it saved you time, a Star means the world — and a coffee directly fuels future updates.</i>
+</p>
+
+<p align="center">
+  ⭐ <b>点个 Star</b>，让更多开发者发现这份清单 —— 右上角那颗小星星，是我继续维护的动力。<br/>
+  ⭐ <b>Star</b> it so more developers can find it — that little star in the top-right corner keeps me going.
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <b>微信支付 / WeChat Pay</b><br/>
+      <img src="assets/wechat-pay.jpg" width="260" alt="微信收款码"/><br/>
+      <sub>打开微信扫一扫</sub>
+    </td>
+    <td align="center" width="50%">
+      <b>支付宝 / Alipay</b><br/>
+      <img src="assets/alipay.jpg" width="260" alt="支付宝收款码"/><br/>
+      <sub>打开支付宝扫一扫</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  ☕ 感谢每一份支持 —— 每一笔打赏都会变成更多优质项目的整理与分享。<br/>
+  ☕ Thanks for every bit of support — every coffee turns into more curated projects.
+</p>
 
 ---
 
